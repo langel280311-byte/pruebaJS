@@ -1,4 +1,4 @@
-import Sidebar from "@/components/Sidebar";
+import { Sidebar } from "@/components/Sidebar";
 import { getSession } from "@/utils";
 import { homeController } from "@/controllers/home.controller";
 
